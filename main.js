@@ -7,14 +7,16 @@
      ================================================================ */
   const CONFIG = {
     name: 'pretty eyes',                 // her name or nickname
-    from: 'P',                           // you
-    intro: 'psst…\ni made something for you.',
+    from: 'Addi',                        // you
+    intro: 'psst…\ni made something for you, nehal.',
     caption: 'it started with those eyes.',
     lines: [
       'hey {name},',
       'i tried to draw you with code.',
       'it took {count} characters,',
       'and none of them were enough.',
+      'i fell,',
+      'and i love you so much.',
     ],
     signoff: '— yours, {from}',
     loveText: 'pretty eyes ♥ ',          // used by the "words" glyph set
