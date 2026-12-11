@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>pretty eyes</title>
+  <meta name="theme-color" content="#07060b">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦚</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="stage" aria-label="An ASCII portrait of her, drawn in characters"></canvas>
+
+  <p class="caption" id="caption"></p>
+
+  <main class="copy" id="copy">
+    <h1 class="title">pretty <em>eyes</em></h1>
+    <div class="lines" id="lines" aria-live="polite"></div>
+  </main>
+
+  <div class="eye-label" id="eyeLabel">&larr; these</div>
+
+  <nav class="controls" id="controls" aria-label="Portrait controls">
+    <button type="button" data-action="palette">palette: <b>true color</b></button>
+    <button type="button" data-action="glyphs">glyphs: <b>classic</b></button>
+    <button type="button" data-action="copy">copy ascii</button>
+    <button type="button" data-action="replay">replay</button>
+  </nav>
+
+  <p class="hint" id="hint">move your cursor over her &middot; click for &hearts;</p>
+
+  <div class="intro" id="intro">
+    <p class="intro-text" id="introText"></p>
+    <button type="button" class="open" id="open">[ open ]</button>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <noscript><p class="noscript">this one needs javascript turned on &hearts;</p></noscript>
+
+  <script src="assets/portrait.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
